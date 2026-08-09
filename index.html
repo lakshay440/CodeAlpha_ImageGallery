@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Image Gallery</h1>
+
+    <div class="buttons">
+    <button onclick="filterSelection('all')">All</button>
+    <button onclick="filterSelection('nature')">Nature</button>
+    <button onclick="filterSelection('king')">King</button>
+    <button onclick="filterSelection('animal')">Animals</button>
+</div>
+
+    <!-- Lightbox -->
+    <div class="full-img" id="fullImgBox">
+
+        <span class="close" onclick="closeFullImg()">×</span>
+
+        <button class="prev" onclick="changeImage(-1)">❮</button>
+
+        <img src="" id="fullImg">
+
+        <button class="next" onclick="changeImage(1)">❯</button>
+
+    </div>
+
+    <!-- Gallery -->
+    <div class="img-gallery">
+
+    <div class="image nature">
+        <img src="image/img1.avif" onclick="openFullImg(0)">
+    </div>
+
+     <div class="image animal">
+        <img src="image/img2.jpg" onclick="openFullImg(1)">
+    </div>
+
+    <div class="image animal">
+        <img src="image/img3.jpg" onclick="openFullImg(2)">
+    </div>
+
+    <div class="image nature">
+        <img src="image/img4.jpg" onclick="openFullImg(3)">
+    </div>
+
+    <div class="image nature">
+        <img src="image/img5.jpg" onclick="openFullImg(4)">
+    </div>
+
+    <div class="image animal">
+        <img src="image/img6.jpg" onclick="openFullImg(5)">
+    </div>   
+
+    <div class="image king">
+        <img src="image/img7.webp" onclick="openFullImg(6)">
+    </div>
+
+    <div class="image king">
+        <img src="image/img8.jpg" onclick="openFullImg(7)">
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
